@@ -1,0 +1,16 @@
+=============== Mar 14, 2026 (PKT) ===============
+11:53:36.328521 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+11:53:36.338558 db@open opening
+11:53:36.340558 version@stat F·[] S·0B[] Sc·[]
+11:53:36.349544 db@janitor F·2 G·0
+11:53:36.349544 db@open done T·10.986ms
+=============== Mar 14, 2026 (PKT) ===============
+11:53:58.952549 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+11:53:58.952549 version@stat F·[] S·0B[] Sc·[]
+11:53:58.952549 db@open opening
+11:53:58.953551 journal@recovery F·1
+11:53:58.954220 journal@recovery recovering @1
+11:53:58.960737 memdb@flush created L0@2 N·14 S·901B "H\x83\xec..\r\r%,v8":"\xe8\xe3\x8f..h4\x0e,v4"
+11:53:58.964311 version@stat F·[1] S·901B[901B] Sc·[0.25]
+11:53:58.976987 db@janitor F·3 G·0
+11:53:58.976987 db@open done T·24.4382ms

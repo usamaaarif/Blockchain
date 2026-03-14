@@ -1,0 +1,10 @@
+Geth
+Version: 1.7.3-stable
+Git Commit: 4bb3c89d44e372e6a9ab85a8be0c9345265c763a
+Architecture: amd64
+Protocol Versions: [63 62]
+Network Id: 1
+Go Version: go1.9
+Operating System: windows
+GOPATH=
+GOROOT=c:\go
